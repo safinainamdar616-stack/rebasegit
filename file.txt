@@ -2,3 +2,5 @@ hi this is rebase prog
 modified in local
 remote modified
 new changes
+second change
+
